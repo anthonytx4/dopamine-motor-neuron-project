@@ -1,0 +1,41 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Bold;\f1\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Background:
+\f1\b0  The "Sense of Agency" (the feeling that "I am the one causing this action") relies on the brain's ability to predict the sensory consequences of its own motor commands. It is hypothesized that in Schizophrenia, this predictive mechanism (Efference Copy) fails, causing self-generated actions to be perceived as external. Concurrently, the "Dopamine Hypothesis" suggests that aberrant salience attribution amplifies these prediction errors. This project sought to model the interaction between these two mechanisms.\
+
+\f0\b Methods:
+\f1\b0  We constructed a spiking neural network (SNN) using the Brian2 simulator, consisting of Motor (M), Sensory (S), and Agency Detector (A) neuronal populations. We implemented an inhibitory efference copy pathway (M\uc0\u8594 S inhibitory ) to simulate predictive cancellation. We performed a parameter sweep varying efference Strength (0.0\u8722 1.0) and Dopaminergic Gain (1.0\u8722 3.0). Stability analysis was performed using a system of Ordinary Differential Equations (ODEs) to determine the mathematical equilibria of the system.\
+
+\f0\b Results:
+\f1\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls1\ilvl0
+\f0\b \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Baseline:
+\f1\b0  In the healthy regime (Efference Strength =1.0), self-generated motor signals were successfully cancelled at the sensory cortex, resulting in zero activation of the Agency Detector.\
+\ls1\ilvl0
+\f0\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Simulation:
+\f1\b0  Parameter sweeps revealed a non-linear interaction: High dopamine alone did not cause hallucinations if prediction was intact. However, the combination of 
+\f0\b Low Efference Strength (<0.4)
+\f1\b0  and 
+\f0\b High Dopamine (>2.0)
+\f1\b0  produced a phase transition into a high-agency "delusional" state (heatmap analysis).\
+\ls1\ilvl0
+\f0\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Stability Analysis:
+\f1\b0  ODE analysis demonstrated that the "Psychotic State" represents a stable attractor. Once the predictive damping falls below a critical threshold, the system diverges, and the high-agency state becomes mathematically stable, explaining the persistence of delusions.\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b \cf0 Conclusion:
+\f1\b0  Our model supports the hypothesis that positive symptoms of Schizophrenia (hallucinations/delusions) are not solely driven by dopamine excess but are the result of a "Perfect Storm": a failure in top-down prediction (efference copy) that is catastrophically amplified by bottom-up dopaminergic gain.\
+}
